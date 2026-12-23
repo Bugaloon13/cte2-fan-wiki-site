@@ -35,3 +35,14 @@ alternate_style = true
 
 [project.markdown_extensions.pymdownx.snippets]
 auto_append = ["includes/glossary.md"]
+
+# Start in dark mode, while allowing readers to switch to light mode.
+[[project.theme.palette]]
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
