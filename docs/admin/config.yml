@@ -6,7 +6,7 @@ backend:
   repo: Bugaloon13/cte2-fan-wiki-content
   branch: main
   auth_type: additions
-  base_url: https://YOUR_WORKER.workers.dev
+  base_url: https://sveltia-cms-additions.ilyakhiaruntsaw.workers.dev
 
 # Sveltia CMS Editorial Workflow creates a separate branch and Pull Request
 # for each entry. GitHub Rulesets, not this UI setting, enforce approval.
