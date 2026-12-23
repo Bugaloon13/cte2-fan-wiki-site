@@ -4,11 +4,6 @@ set -euo pipefail
 : "${CONTENT_REPOSITORY:?Set CONTENT_REPOSITORY, e.g. owner/cte2-fan-wiki-content}"
 CONTENT_BRANCH="${CONTENT_BRANCH:-main}"
 
-if [[ "$CONTENT_REPOSITORY" == *"Bugaloon13"* ]]; then
-  echo "Replace Bugaloon13 in CONTENT_REPOSITORY first." >&2
-  exit 1
-fi
-
 TMP_DIR="$(mktemp -d)"
 trap 'rm -rf "$TMP_DIR"' EXIT
 
