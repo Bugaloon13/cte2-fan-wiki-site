@@ -1,0 +1,62 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+
+# The CMS is hosted by cte2-fan-wiki-site, but edits ONLY this repository.
+backend:
+  name: github
+  repo: Bugaloon13/cte2-fan-wiki-content
+  branch: main
+  auth_type: additions
+  base_url: https://YOUR_WORKER.workers.dev
+
+# Sveltia CMS Editorial Workflow creates a separate branch and Pull Request
+# for each entry. GitHub Rulesets, not this UI setting, enforce approval.
+publish_mode: editorial_workflow
+
+# Content repository paths:
+#   assets/uploads/ = actual file location
+#   /cte2-fan-wiki-site/assets/uploads = public GitHub Pages URL path
+media_folder: /assets/uploads
+public_folder: /cte2-fan-wiki-site/assets/uploads
+
+# The site URL is also used by the CMS for live-site and asset URLs.
+site_url: https://Bugaloon13.github.io/cte2-fan-wiki-site/
+
+collections:
+  - name: pages
+    label: Статьи wiki
+    label_singular: Статья
+    description: Гайды и справочные страницы CTE2 Fan Wiki.
+    folder: wiki
+    create: true
+    delete: true
+    extension: md
+    nested:
+      depth: 10
+      summary: "{{title}}"
+      subfolders: false
+    # Required for Sveltia CMS nested-entry paths in MkDocs/Zensical projects.
+    meta:
+      path: {}
+    summary: "{{title}}"
+    fields:
+      - name: title
+        label: Заголовок
+        widget: string
+        required: true
+      - name: description
+        label: Краткое описание
+        widget: text
+        required: false
+      - name: body
+        label: Содержание
+        widget: richtext
+        format: markdown
+        modes:
+          - rich_text
+          - raw
+        editor_components:
+          - code-block
+          - image
+          - table
+          - hr
+        required: true

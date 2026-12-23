@@ -1,0 +1,37 @@
+[project]
+site_name = "CTE2 Fan Wiki"
+site_description = "Руководства и справочник по созданию модификаций Minecraft."
+site_url = "https://Bugaloon13.github.io/cte2-fan-wiki-site/"
+repo_url = "https://github.com/Bugaloon13/cte2-fan-wiki-site"
+docs_dir = "docs"
+site_dir = "site"
+
+[project.theme]
+language = "ru"
+features = [
+  "navigation.instant",
+  "navigation.sections",
+  "navigation.expand",
+  "navigation.path",
+  "content.code.copy",
+  "content.tooltips",
+  "toc.follow",
+]
+
+[project.plugins.awesome-nav]
+enabled = true
+
+[project.markdown_extensions]
+abbr = {}
+attr_list = {}
+admonition = {}
+
+[project.markdown_extensions.pymdownx.details]
+
+[project.markdown_extensions.pymdownx.superfences]
+
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+
+[project.markdown_extensions.pymdownx.snippets]
+auto_append = ["includes/glossary.md"]
