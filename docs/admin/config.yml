@@ -13,6 +13,7 @@ backend:
 publish_mode: editorial_workflow
 
 # Content repository paths:
+#   home.md = editable homepage
 #   assets/uploads/ = actual file location
 #   /cte2-fan-wiki-site/assets/uploads = public GitHub Pages URL path
 media_folder: /assets/uploads
@@ -22,6 +23,36 @@ public_folder: /cte2-fan-wiki-site/assets/uploads
 site_url: https://Bugaloon13.github.io/cte2-fan-wiki-site/
 
 collections:
+  - name: home
+    label: Home page
+    description: Edit the content shown on the public wiki homepage.
+    files:
+      - name: home
+        label: Home page
+        file: home.md
+        fields:
+          - name: title
+            label: Title
+            widget: string
+            required: true
+          - name: description
+            label: Description
+            widget: text
+            required: false
+          - name: body
+            label: Content
+            widget: richtext
+            format: markdown
+            modes:
+              - rich_text
+              - raw
+            editor_components:
+              - code-block
+              - image
+              - table
+              - hr
+            required: true
+
   - name: pages
     label: Wiki articles
     label_singular: Article
