@@ -23,9 +23,9 @@ site_url: https://Bugaloon13.github.io/cte2-fan-wiki-site/
 
 collections:
   - name: pages
-    label: Статьи wiki
-    label_singular: Статья
-    description: Гайды и справочные страницы CTE2 Fan Wiki.
+    label: Wiki articles
+    label_singular: Article
+    description: CTE2 guides and reference pages.
     folder: wiki
     create: true
     delete: true
@@ -40,15 +40,15 @@ collections:
     summary: "{{title}}"
     fields:
       - name: title
-        label: Заголовок
+        label: Title
         widget: string
         required: true
       - name: description
-        label: Краткое описание
+        label: Description
         widget: text
         required: false
       - name: body
-        label: Содержание
+        label: Content
         widget: richtext
         format: markdown
         modes:
