@@ -1,13 +1,13 @@
 [project]
 site_name = "CTE2 Fan Wiki"
-site_description = "Руководства и справочник по созданию модификаций Minecraft."
+site_description = "Guides and reference for the CTE2 mod."
 site_url = "https://Bugaloon13.github.io/cte2-fan-wiki-site/"
 repo_url = "https://github.com/Bugaloon13/cte2-fan-wiki-site"
 docs_dir = "docs"
 site_dir = "site"
 
 [project.theme]
-language = "ru"
+language = "en"
 features = [
   "navigation.instant",
   "navigation.sections",
