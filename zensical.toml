@@ -5,7 +5,15 @@ site_url = "https://Bugaloon13.github.io/cte2-fan-wiki-site/"
 repo_url = "https://github.com/Bugaloon13/cte2-fan-wiki-site"
 docs_dir = "docs"
 site_dir = "site"
-extra_css = ["stylesheets/mns.css"]
+# Tooltips on links to the CTE2 Library. The embed stylesheet goes first so
+# the theme can override its --cte2- variables.
+extra_css = [
+  "https://ryongen.github.io/cte2-library/embed.css",
+  "stylesheets/mns.css",
+]
+extra_javascript = [
+  { path = "https://ryongen.github.io/cte2-library/embed.js", type = "module" },
+]
 
 [project.theme]
 language = "en"
