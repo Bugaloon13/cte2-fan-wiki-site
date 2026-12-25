@@ -5,6 +5,7 @@ site_url = "https://Bugaloon13.github.io/cte2-fan-wiki-site/"
 repo_url = "https://github.com/Bugaloon13/cte2-fan-wiki-site"
 docs_dir = "docs"
 site_dir = "site"
+extra_css = ["stylesheets/mns.css"]
 
 [project.theme]
 language = "en"
@@ -36,7 +37,8 @@ alternate_style = true
 [project.markdown_extensions.pymdownx.snippets]
 auto_append = ["includes/glossary.md"]
 
-# Start in dark mode, while allowing readers to switch to light mode.
+# Start in dark mode. Readers can cycle through dark, light and game themes.
+# Each toggle name describes the theme it switches to.
 [[project.theme.palette]]
 scheme = "slate"
 toggle.icon = "lucide/moon"
@@ -45,4 +47,9 @@ toggle.name = "Switch to light mode"
 [[project.theme.palette]]
 scheme = "default"
 toggle.icon = "lucide/sun"
+toggle.name = "Switch to game theme"
+
+[[project.theme.palette]]
+scheme = "mns"
+toggle.icon = "lucide/swords"
 toggle.name = "Switch to dark mode"
