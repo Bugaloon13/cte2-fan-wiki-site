@@ -34,6 +34,8 @@ enabled = true
 abbr = {}
 attr_list = {}
 admonition = {}
+# Match the CMS rich-text preview: preserve single line breaks in Markdown.
+nl2br = {}
 
 [project.markdown_extensions.pymdownx.details]
 
