@@ -24,8 +24,9 @@ if [[ ! -f "$TMP_DIR/content/home.md" ]]; then
 fi
 
 mkdir -p docs includes
-# Remove the previous content but preserve docs/admin/, where Sveltia CMS lives.
-find docs -mindepth 1 -maxdepth 1 ! -name admin -exec rm -rf -- {} +
+# Remove the previous content but preserve docs/admin/, where Sveltia CMS lives,
+# and docs/stylesheets/, which holds the site theme.
+find docs -mindepth 1 -maxdepth 1 ! -name admin ! -name stylesheets -exec rm -rf -- {} +
 cp -a "$TMP_DIR/content/wiki/." docs/
 cp "$TMP_DIR/content/glossary.md" includes/glossary.md
 # The editable CMS file at the content repository root becomes the site homepage.
